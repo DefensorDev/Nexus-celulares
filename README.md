@@ -106,12 +106,6 @@ Este projeto faz parte do meu portfólio de desenvolvimento web e tem como objet
 - Navegação entre páginas.
 - Publicação de aplicações web.
 
-## 📌 Status
-
-**Em desenvolvimento.**
-
-O projeto pode receber melhorias visuais, novas funcionalidades e ajustes de responsividade.
-
 ---
 
 \<p align="center">
