@@ -1,8 +1,7 @@
 
 import { Link, NavLink } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Smartphone, Menu, X } from "lucide-react";
 import { useState } from "react";
-import iconNav from "../assets/iconnav.webp";
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -19,11 +18,14 @@ export default function Header() {
     <header className="header">
       <div className="container nav-container">
         <Link to="/" className="logo" onClick={() => setOpen(false)}>
-          <img
-            src={iconNav}
-            alt="LM Celulares"
-            className="logo-image"
-          />
+          <span className="logo-icon">
+            <Smartphone size={23} />
+          </span>
+
+          <span>
+            Nexus<span className="accent">.</span>
+            <small>CELULARES</small>
+          </span>
         </Link>
 
         <button

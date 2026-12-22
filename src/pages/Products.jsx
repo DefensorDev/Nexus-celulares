@@ -1,9 +1,6 @@
-
 import { useState } from "react";
 import { products } from "../data/products";
 import { MessageCircle } from "lucide-react";
-
-const number = "5519996231898"; // Confirmar com a loja.
 
 export default function Products() {
   const [brand, setBrand] = useState("Todos");
@@ -15,14 +12,10 @@ export default function Products() {
   );
 
   function contact(product) {
-    const message = encodeURIComponent(
-      `Olá! Gostaria de consultar a disponibilidade do ${product.name}.`
-    );
+    const message = `Olá! Gostaria de consultar a disponibilidade do ${product.name}.`;
 
-    window.open(
-      `https://wa.me/${number}?text=${message}`,
-      "_blank",
-      "noopener,noreferrer"
+    alert(
+      `${message}\n\nEste é um projeto demonstrativo. Nenhuma mensagem foi enviada.`
     );
   }
 
@@ -32,7 +25,7 @@ export default function Products() {
         <span className="eyebrow">CATÁLOGO</span>
         <h1 className="page-title">Nossos produtos</h1>
         <p className="page-description">
-          Explore nosso catálogo e consulte disponibilidade pelo WhatsApp.
+          Explore nosso catálogo e consulte os produtos disponíveis.
         </p>
 
         <div className="filters">
@@ -51,7 +44,9 @@ export default function Products() {
           {filtered.map((product) => (
             <article className="product-card" key={product.id}>
               <div className="product-image">
-                <img src={product.image} alt={product.name}
+                <img
+                  src={product.image}
+                  alt={product.name}
                   onError={(e) => {
                     e.currentTarget.style.display = "none";
                   }}
@@ -84,7 +79,7 @@ export default function Products() {
 
         <p className="demo-notice">
           Catálogo demonstrativo. Produtos, preços e disponibilidade
-          ainda não foram confirmados pela loja.
+          são ilustrativos e não representam ofertas reais.
         </p>
       </div>
     </section>

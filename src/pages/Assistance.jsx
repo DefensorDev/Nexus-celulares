@@ -1,8 +1,6 @@
 
 import { Wrench, Battery, MonitorSmartphone, Plug } from "lucide-react";
 
-const number = "5519996231898";
-
 const services = [
   {
     icon: MonitorSmartphone,
@@ -28,14 +26,10 @@ const services = [
 
 export default function Assistance() {
   function request(service) {
-    const message = encodeURIComponent(
-      `Olá! Gostaria de solicitar informações sobre ${service}.`
-    );
+    const message = `Olá! Gostaria de solicitar informações sobre ${service}.`;
 
-    window.open(
-      `https://wa.me/${number}?text=${message}`,
-      "_blank",
-      "noopener,noreferrer"
+    alert(
+      `Prévia da mensagem:\n\n${message}\n\nProjeto demonstrativo — nenhuma mensagem foi enviada.`
     );
   }
 
@@ -68,7 +62,7 @@ export default function Assistance() {
         </div>
 
         <p className="demo-notice">
-          Serviços ilustrativos, sujeitos à confirmação pela LM Celulares.
+          Serviços ilustrativos para fins demonstrativos.
         </p>
       </div>
     </section>

@@ -2,44 +2,68 @@
 import { MapPin, MessageCircle } from "lucide-react";
 
 export default function Contact() {
+  function showLocation() {
+    alert(
+      "Nexus — Loja demonstrativa\n\n" +
+      "Endereço fictício:\n" +
+      "Rua Exemplo, 123\n" +
+      "Centro — Cidade Fictícia, XX\n" +
+      "CEP: 00000-000\n\n" +
+      "Esta localização é apenas ilustrativa."
+    );
+  }
+
+  function showContact() {
+    alert(
+      "Nexus — Atendimento\n\n" +
+      "Olá! Gostaria de conhecer os produtos e serviços da Nexus.\n\n" +
+      "Este é um projeto demonstrativo. Nenhuma mensagem foi enviada."
+    );
+  }
+
   return (
     <section className="section page-section">
       <div className="container narrow">
-        <span className="eyebrow">FALE CONOSCO</span>
+        <span className="eyebrow">FALE COM A NEXUS</span>
         <h1 className="page-title">Entre em contato</h1>
+
+        <p className="page-description">
+          Estamos prontos para ajudar você a encontrar a tecnologia
+          ideal para o seu dia a dia.
+        </p>
 
         <div className="info-panel">
           <MapPin size={27} />
           <h2>Visite nossa loja</h2>
-          <p>Rua do Rosário, 2394 - Paulista</p>
-          <p>Piracicaba - SP, CEP 13401-138</p>
+          <p>Rua Exemplo, 123 — Centro</p>
+          <p>Cidade Fictícia — XX, CEP 00000-000</p>
 
-          <a
+          <button
             className="button secondary"
-            href="https://www.google.com/maps/search/?api=1&query=Rua+do+Rosario+2394+Piracicaba+SP"
-            target="_blank"
-            rel="noopener noreferrer"
+            type="button"
+            onClick={showLocation}
           >
             Ver localização
-          </a>
+          </button>
         </div>
 
         <div className="info-panel">
           <MessageCircle size={27} />
-          <h2>WhatsApp</h2>
-          <p>Consulte produtos e serviços diretamente.</p>
-          <a
+          <h2>Atendimento Nexus</h2>
+          <p>Consulte nossos produtos e serviços.</p>
+
+          <button
             className="button primary"
-            href="https://wa.me/5519996231898"
-            target="_blank"
-            rel="noopener noreferrer"
+            type="button"
+            onClick={showContact}
           >
-            Conversar pelo WhatsApp
-          </a>
+            Entrar em contato
+          </button>
         </div>
 
         <p className="demo-notice">
-          Telefone e endereço precisam ser confirmados com a empresa.
+          Nexus é uma marca fictícia criada para fins demonstrativos.
+          Endereço e atendimento são ilustrativos.
         </p>
       </div>
     </section>

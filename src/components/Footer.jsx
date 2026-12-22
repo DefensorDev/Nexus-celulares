@@ -9,7 +9,7 @@ export default function Footer() {
         <div>
           <Link to="/" className="logo">
             <Smartphone size={23} />
-            <span>LM<span className="accent">.</span> CELULARES</span>
+            <span>Nexus<span className="accent">.</span> CELULARES</span>
           </Link>
           <p>Tecnologia, produtos e assistência.</p>
         </div>
@@ -22,13 +22,13 @@ export default function Footer() {
         </div>
 
         <div className="footer-contact">
-          <p><MapPin size={16} /> Piracicaba - SP</p>
+          <p><MapPin size={16} /> Local - XX</p>
           <p><MessageCircle size={16} /> Atendimento pelo WhatsApp</p>
         </div>
       </div>
 
       <div className="container copyright">
-        © {new Date().getFullYear()} LM Celulares. Demonstração não oficial.
+        © {new Date().getFullYear()} Nexus. Demonstração fictícia.
       </div>
     </footer>
   );
