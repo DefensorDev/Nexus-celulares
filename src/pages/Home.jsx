@@ -1,11 +1,13 @@
 
 import { Link } from "react-router-dom";
+import favicon from "../assets/favicon.webp";
 import {
   ArrowRight,
   Smartphone,
   Wrench,
   ShieldCheck,
-  Zap
+  Zap,
+  FileArchiveIcon
 } from "lucide-react";
 
 export default function Home() {
@@ -49,7 +51,7 @@ export default function Home() {
             <div className="glow"></div>
             <div className="phone-mockup">
               <div className="phone-camera"></div>
-              <img src="src/assets/favicon.webp" alt="LM Celulares" className="hero-icon"/>
+              <img src={favicon} alt="LM Celulares" className="hero-icon"/>
               <span>CELULARES</span>
             </div>
             <div className="floating-label">
